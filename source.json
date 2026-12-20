@@ -1,0 +1,33 @@
+{
+  "name": "Bible Station",
+  "subtitle": "Scripture memory and read-through tracker",
+  "identifier": "com.jaredhaftelpersonalteam.biblestation.source",
+  "sourceURL": "https://raw.githubusercontent.com/haftel/bible-station-altstore/main/source.json",
+  "iconURL": "https://raw.githubusercontent.com/haftel/bible-station-altstore/main/AppIcon-Light.png",
+  "apps": [
+    {
+      "name": "Bible Station",
+      "bundleIdentifier": "com.jaredhaftelpersonalteam.BibleStation",
+      "developerName": "Jared Haftel",
+      "subtitle": "Memorize scripture and track your Bible reading",
+      "localizedDescription": "Native SwiftUI companion app for biblestation.org with 5 memory modes, offline NIV 2011/1984 & 1,189 chapter guides, and cross-device sync.",
+      "iconURL": "https://raw.githubusercontent.com/haftel/bible-station-altstore/main/AppIcon-Light.png",
+      "tintColor": "#000000",
+      "versions": [
+        {
+          "version": "1.0",
+          "buildVersion": "1",
+          "date": "2026-12-20T04:12:32Z",
+          "localizedDescription": "Initial AltStore release.",
+          "downloadURL": "https://github.com/haftel/bible-station-altstore/releases/download/v1.0-b1/BibleStation-1.0-b1.ipa",
+          "size": 3522796,
+          "minOSVersion": "17.0"
+        }
+      ],
+      "appPermissions": {
+        "entitlements": [],
+        "privacy": {}
+      }
+    }
+  ]
+}
