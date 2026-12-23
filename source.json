@@ -15,6 +15,15 @@
       "tintColor": "#000000",
       "versions": [
         {
+          "version": "1.3",
+          "buildVersion": "4",
+          "date": "2026-12-23T16:55:17Z",
+          "localizedDescription": "Added Delete Plan button (with confirmation) for any reading plan, including unfinished or single active plans, and a Catch Up button to shift the next unread day to today.",
+          "downloadURL": "https://github.com/haftel/bible-station-altstore/releases/download/v1.3-b4/BibleStation-1.3-b4.ipa",
+          "size": 3646949,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.2",
           "buildVersion": "3",
           "date": "2026-12-21T14:57:21Z",
