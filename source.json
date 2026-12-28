@@ -15,6 +15,15 @@
       "tintColor": "#000000",
       "versions": [
         {
+          "version": "2.0.1",
+          "buildVersion": "7",
+          "date": "2026-12-28T22:18:22Z",
+          "localizedDescription": "Psalm superscriptions (v2.0.1): preserve native superscriptions in KJV, NKJV, CSB, NASB, AMP, ASV, WEB, and BBE (including fixing an ASV regex overlap), and display 117 bundled public-domain WEB superscriptions above verse 1 in both Verse-by-Verse and Full Chapter modes for NIV 2011, NIV 1984, ESV, NLT, and NET.",
+          "downloadURL": "https://github.com/haftel/bible-station-altstore/releases/download/v2.0.1-b7/BibleStation-2.0.1-b7.ipa",
+          "size": 3695088,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.0",
           "buildVersion": "6",
           "date": "2026-12-28T21:45:18Z",
