@@ -15,6 +15,15 @@
       "tintColor": "#000000",
       "versions": [
         {
+          "version": "2.0",
+          "buildVersion": "6",
+          "date": "2026-12-28T21:45:18Z",
+          "localizedDescription": "Major visual redesign (v2.0): new indigo/slate adaptive color palette and rounded heading font, custom StationLandscape artwork on Launch Splash, Memorize, Read Bible, and Chapter Guides, redesigned Memorize mode tiles and floating quote practice cards, new Read Bible hero progress ring with unified read-through stats, adaptive book cards, refreshed Reading Plan preset cards, and serif chapter headers.",
+          "downloadURL": "https://github.com/haftel/bible-station-altstore/releases/download/v2.0-b6/BibleStation-2.0-b6.ipa",
+          "size": 3688617,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "1.4",
           "buildVersion": "5",
           "date": "2026-12-27T19:42:07Z",
