@@ -15,6 +15,15 @@
       "tintColor": "#000000",
       "versions": [
         {
+          "version": "2.1",
+          "buildVersion": "8",
+          "date": "2026-12-28T22:25:01Z",
+          "localizedDescription": "Daily reading plan reminders (v2.1): sends \"It's time to complete your reading plan!\" each day at your chosen time (defaults to 8:00 PM) only if you haven't finished that day's reading plan. Automatically cancels today's reminder when you complete your reading, with a toggle and time picker in Sync & Appearance.",
+          "downloadURL": "https://github.com/haftel/bible-station-altstore/releases/download/v2.1-b8/BibleStation-2.1-b8.ipa",
+          "size": 3710657,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.0.1",
           "buildVersion": "7",
           "date": "2026-12-28T22:18:22Z",
