@@ -15,6 +15,15 @@
       "tintColor": "#000000",
       "versions": [
         {
+          "version": "2.3",
+          "buildVersion": "10",
+          "date": "2026-12-29T03:53:58Z",
+          "localizedDescription": "Updated Traditional reading plans (premade and Automatic \u2192 Traditional) to distribute Psalms & Proverbs, Old Testament, and New Testament sequentially by lowest current word count, spreading ties evenly and using average group chapter word count during multi-pass selection.",
+          "downloadURL": "https://github.com/haftel/bible-station-altstore/releases/download/v2.3-b10/BibleStation-2.3-b10.ipa",
+          "size": 3712020,
+          "minOSVersion": "17.0"
+        },
+        {
           "version": "2.2",
           "buildVersion": "9",
           "date": "2026-12-29T03:30:40Z",
